@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 mec est la
+=======
+thierr
+>>>>>>> feacture-amelioration
